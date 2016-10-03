@@ -64,6 +64,7 @@
 [  
    {  
       "id":1,
+      "name":"Hard Rock Tour",
       "venue":"Vagon",
       "date":"2016-12-01 20:00:00",
       "people":[  
@@ -103,6 +104,7 @@
    },
    {  
       "id":2,
+      "name":"Christmas Classics",
       "venue":"Rudolfinum",
       "date":"2016-12-24 19:00:00",
       "people":[  
